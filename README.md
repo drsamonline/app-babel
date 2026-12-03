@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="app-babel — Forge app — offline, single-file, no account, no telemetry." width="100%">
+  <img src="assets/readme/card.svg" alt="app-babel — A real-time bridge for sign language, on device." width="100%">
 </p>
 <!-- visual:end -->
 
