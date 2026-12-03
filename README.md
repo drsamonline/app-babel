@@ -1,5 +1,11 @@
 # Babel
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-babel — A real-time bridge for sign language, on device." width="100%">
+</p>
+<!-- visual:end -->
+
 Ten signs, and a hand for a word. A hand outside the vocabulary is **refused rather than guessed**.
 
 - **Demo:** https://drsamonline.github.io/app-babel/play/index.html
