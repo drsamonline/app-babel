@@ -72,6 +72,12 @@ node tests/ui-tests.js        # the page in jsdom — 18 assertions
 node tests/page-smoke.js      # every local src/href resolves, nothing off-origin
 ```
 
+`node test-node.js` runs all 5 suites in one go and prints the total, which is the number this section states:
+
+```
+140 passed, 0 failed
+```
+
 Mutation-tested six ways on 27/11/2026, all red: the threshold off so anything is recognised (4 failures), an
 avatar that invents a hand (3), two signs sharing a word (1), the avatar not being the stored reference (18),
 a broken history starting empty (3), and a distance that ignores the shape (33).
